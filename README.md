@@ -2,7 +2,7 @@
 
 Aplikasi web interaktif berbasis **Vanilla JavaScript (ES6 Modules)** dan **Fetch API** untuk layanan cuci, perawatan, serta reparasi sepatu **Vol House Shoes Care**. Aplikasi ini memungkinkan pelanggan menjelajahi katalog layanan, menghitung estimasi biaya dan waktu pengerjaan secara langsung, menjadwalkan antar/jemput sepatu terintegrasi dengan WhatsApp, hingga melacak status pengerjaan pesanan.
 
-Review Aplikasi Demo https://fahmiawaa.github.io/volhous-shoescare/
+Review Aplikasi Demo https://fahmiawaa.github.io/volhouse-shoescare/
 
 ---
 
