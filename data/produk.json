@@ -1,0 +1,10 @@
+[
+  {"id":1,"nama":"Fast Clean","kategori":"cuci","harga":30000,"durasi":1,"deskripsi":"Cuci bagian luar dan tali. Cocok untuk pemakaian harian.","gambar":"img/fast-clean.svg"},
+  {"id":2,"nama":"Deep Clean","kategori":"cuci","harga":40000,"durasi":2,"deskripsi":"Cuci luar-dalam: upper, insole, midsole, dan tali.","gambar":"img/deep-clean.svg"},
+  {"id":3,"nama":"Leather & Suede Care","kategori":"cuci","harga":55000,"durasi":3,"deskripsi":"Pembersih khusus kulit dan suede, ditutup kondisioner.","gambar":"img/leather-suede.svg"},
+  {"id":4,"nama":"Unyellowing Sole","kategori":"perawatan","harga":35000,"durasi":3,"deskripsi":"Mengembalikan warna sol putih yang menguning.","gambar":"img/unyellowing.svg"},
+  {"id":5,"nama":"Anti-Odor Treatment","kategori":"perawatan","harga":20000,"durasi":1,"deskripsi":"Menghilangkan bakteri dan bau di bagian dalam sepatu.","gambar":"img/anti-odor.svg"},
+  {"id":6,"nama":"Repaint","kategori":"perbaikan","harga":50000,"durasi":5,"deskripsi":"Cat ulang bagian yang pudar atau terkelupas.","gambar":"img/repaint.svg"},
+  {"id":7,"nama":"Reglue Sol","kategori":"perbaikan","harga":45000,"durasi":3,"deskripsi":"Lem ulang sol yang mulai lepas, per pasang.","gambar":"img/reglue.svg"},
+  {"id":8,"nama":"Waterproof Coating","kategori":"proteksi","harga":25000,"durasi":1,"deskripsi":"Lapisan anti air dan noda agar sepatu lebih awet.","gambar":"img/waterproof.svg"}
+]

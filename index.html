@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vol House Shoes Care — Cuci & Perawatan Sepatu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#layanan" class="skip-link">Lewati ke daftar layanan</a>
+
+  <header class="site-header">
+    <a class="brand" href="#atas">Vol House Shoes Care</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#pesan">Pesan</a>
+      <a href="#lacak">Lacak</a>
+      <a href="#tips">Tips</a>
+    </nav>
+  </header>
+
+  <main id="atas">
+    <section class="hero" aria-labelledby="judul-hero">
+      <div>
+        <h1 id="judul-hero">Sepatu bersih, siap dipakai lagi.</h1>
+        <p>Cuci, rawat, dan perbaiki sepatu kesayanganmu. Pilih layanan, jadwalkan antar atau jemput, lalu pantau statusnya dari sini.</p>
+        <div class="aksi">
+          <a class="btn btn--lime" href="#layanan">Pilih layanan</a>
+          <a class="btn btn--ghost" href="#lacak">Lacak pesanan</a>
+        </div>
+      </div>
+      <svg class="hero__svg" viewBox="0 0 260 170" aria-hidden="true" width="260" height="170">
+        <circle cx="40" cy="40" r="22" fill="#c6f432"/><circle cx="214" cy="30" r="12" fill="#0e9aa7"/><circle cx="236" cy="78" r="7" fill="#c6f432"/>
+        <path d="M30 128V78q56-5 78-42l32 3q18 38 78 45 30 5 30 32v12z" fill="#fff"/>
+        <path d="M24 128h224v20H30q-8 0-6-20z" fill="#c6f432"/>
+      </svg>
+    </section>
+
+    <section id="layanan" class="panel" aria-labelledby="judul-layanan">
+      <h2 id="judul-layanan">Layanan</h2>
+      <div class="filter-bar">
+        <div class="field">
+          <label for="cari">Cari layanan</label>
+          <input type="search" id="cari" placeholder="Contoh: sol, kulit, cat">
+        </div>
+        <div id="filter" class="chips" role="group" aria-label="Filter kategori"></div>
+      </div>
+      <p id="status-galeri" class="status" role="status" aria-live="polite">Menunggu data…</p>
+      <div id="grid-produk" class="grid"></div>
+    </section>
+
+    <section id="pesan" class="panel pesan" aria-labelledby="judul-kontak">
+      <div>
+        <h2 id="judul-kontak">Jadwalkan pesanan</h2>
+        <form id="form-kontak" novalidate>
+          <div class="baris2">
+            <div class="field">
+              <label for="nama">Nama lengkap</label>
+              <input type="text" id="nama" name="nama" autocomplete="name" placeholder="Minimal 3 karakter">
+            </div>
+            <div class="field">
+              <label for="wa">Nomor WhatsApp</label>
+              <input type="tel" id="wa" name="wa" autocomplete="tel" inputmode="tel" placeholder="081234567890">
+            </div>
+          </div>
+          <div class="baris2">
+            <div class="field">
+              <label for="jenis">Jenis sepatu</label>
+              <select id="jenis" name="jenis">
+                <option value="">— Pilih jenis —</option>
+                <option>Sneakers kanvas</option><option>Sneakers kulit</option><option>Suede / nubuck</option>
+                <option>Knit / mesh</option><option>Sepatu formal kulit</option><option>Lainnya</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tanggal">Tanggal antar / jemput</label>
+              <input type="date" id="tanggal" name="tanggal">
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend>Cara serah terima</legend>
+            <label class="check"><input type="radio" name="metode" value="antar" checked> Antar sendiri ke outlet</label>
+            <label class="check"><input type="radio" name="metode" value="jemput"> Jemput di alamat saya</label>
+          </fieldset>
+          <div class="field" id="wrap-alamat" hidden>
+            <label for="alamat">Alamat jemput</label>
+            <textarea id="alamat" name="alamat" rows="2" placeholder="Jalan, nomor, patokan"></textarea>
+          </div>
+          <div class="field">
+            <label for="catatan">Catatan kondisi sepatu (opsional)</label>
+            <textarea id="catatan" name="catatan" rows="3" placeholder="Contoh: noda kopi di sisi kiri, sol menguning"></textarea>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="setuju" name="setuju">
+            Saya setuju sepatu dicek dulu saat diterima. Noda lama atau kerusakan bahan bisa tidak hilang sepenuhnya.
+          </label>
+          <button type="submit" class="btn btn--ink">Buat pesanan</button>
+          <p id="status-form" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <aside id="ringkasan" class="ringkasan" aria-label="Ringkasan pesanan"></aside>
+    </section>
+
+    <section id="lacak" class="panel" aria-labelledby="judul-lacak">
+      <h2 id="judul-lacak">Lacak pesanan</h2>
+      <form id="form-lacak" class="lacak-form">
+        <div class="field">
+          <label for="kode">Kode pesanan</label>
+          <input type="text" id="kode" name="kode" placeholder="Contoh: BS-7K2Q" autocomplete="off">
+        </div>
+        <button type="submit" class="btn btn--ink">Cek status</button>
+      </form>
+      <div id="riwayat" class="chips" aria-label="Pesanan terbaru di perangkat ini" hidden></div>
+      <div id="hasil-lacak" aria-live="polite"></div>
+    </section>
+
+    <section id="tips" class="panel" aria-labelledby="judul-tips">
+      <h2 id="judul-tips">Cara merawat sepatu di rumah</h2>
+      <div id="daftar-tips" class="tips"></div>
+    </section>
+
+    <section class="panel panel--kecil" aria-labelledby="judul-newsletter">
+      <h2 id="judul-newsletter">Buletin</h2>
+      <label class="check">
+        <input type="checkbox" id="langganan">
+        Saya ingin menerima buletin bulanan UMKM
+      </label>
+      <p id="status-newsletter" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Harga, durasi, dan nomor WhatsApp pada halaman ini adalah contoh. Ganti sebelum dipakai.</p>
+    <details class="uji">
+      <summary>Mode uji state (praktikum)</summary>
+      <div class="toolbar">
+        <button type="button" class="btn btn--garis" id="btn-muat">Muat ulang</button>
+        <button type="button" class="btn btn--garis" id="btn-kosong">Uji data kosong</button>
+        <button type="button" class="btn btn--garis" id="btn-error">Uji error 404</button>
+      </div>
+    </details>
+    <p>Pemrograman Web I (INF2511) · Sub-CPMK06.1.2 · Tahun Akademik 2026</p>
+  </footer>
+
+  <a class="bar" href="#pesan" id="bar-total">Pilih layanan untuk mulai</a>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
